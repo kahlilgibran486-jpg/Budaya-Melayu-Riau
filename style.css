@@ -1,0 +1,1254 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   ROOT COLOR
+========================== */
+:root{
+    --primary:#1B5E20;
+    --secondary:#D4AF37;
+    --accent:#8B1E1E;
+    --light:#F8F5EE;
+    --dark:#0F3B18;
+    --white:#ffffff;
+    --shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:#333;
+    line-height:1.7;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+section{
+    padding:90px 10%;
+}
+
+h1,h2,h3{
+    font-family:'Cinzel',serif;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:999;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10%;
+    background:rgba(27,94,32,.95);
+    backdrop-filter:blur(12px);
+    transition:.4s;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:35px;
+}
+
+.menu a{
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:var(--secondary);
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    align-items:center;
+
+    gap:60px;
+
+    background:linear-gradient(rgba(27,94,32,.85),rgba(15,59,24,.92)),
+    url("assets/images/bg-melayu.jpg");
+
+    background-size:cover;
+
+    color:white;
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+}
+
+.hero p{
+
+    margin-bottom:35px;
+
+    font-size:18px;
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:14px 34px;
+
+    background:var(--secondary);
+
+    color:#222;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    font-weight:bold;
+}
+
+.btn:hover{
+
+    background:var(--accent);
+
+    color:white;
+
+    transform:translateY(-4px);
+}
+
+/* ==========================
+   TENTANG
+========================== */
+
+.tentang{
+
+    text-align:center;
+}
+
+.tentang h2{
+
+    text-align:center;
+
+    width:100%;
+
+    margin-bottom:30px;
+
+    color:#1B5E20;
+
+    font-family:'Cinzel', serif;
+
+    font-size:40px;
+
+}
+
+.tentang p{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+/* ==========================
+   MAKANAN
+========================== */
+
+.makanan{
+
+    background:white;
+}
+
+.makanan h2{
+
+    text-align:center;
+
+    color:var(--primary);
+
+    margin-bottom:50px;
+
+    font-size:40px;
+}
+
+.card-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+}
+
+.card img{
+
+    height:220px;
+
+    object-fit:cover;
+}
+
+.card h3{
+
+    color:var(--primary);
+
+    padding:15px 20px 10px;
+}
+
+.card p{
+
+    padding:0 20px 25px;
+}
+
+/* ==========================
+   PAKAIAN
+========================== */
+
+.pakaian{
+
+    background:#f7f7f7;
+}
+
+.pakaian h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    color:var(--primary);
+
+    font-size:40px;
+}
+
+.pakaian-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:35px;
+
+    max-width:900px;
+
+    margin:50px auto 0;
+
+}
+.pakaian-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+}
+
+.pakaian-card:hover{
+
+    transform:scale(1.03);
+}
+
+/* ==========================
+   RUMAH ADAT
+========================== */
+
+.rumah h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    color:var(--primary);
+
+    font-size:40px;
+}
+
+.rumah-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+}
+
+.rumah-card{
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:60px 20px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:.4s;
+}
+
+.rumah-card:hover{
+
+    background:var(--accent);
+
+    transform:translateY(-8px);
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+
+.gallery img{
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    transition:.4s;
+
+    cursor:pointer;
+}
+
+.gallery img:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:var(--shadow);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:var(--dark);
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+}
+
+footer h3{
+
+    margin-bottom:15px;
+
+    color:var(--secondary);
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.hero{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+padding-top:120px;
+
+}
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+.menu{
+
+gap:20px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+}
+
+.menu{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+margin-top:15px;
+
+}
+
+.hero h1{
+
+font-size:35px;
+
+}
+
+section{
+
+padding:70px 8%;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.hero h1{
+
+font-size:30px;
+
+}
+
+.btn{
+
+padding:12px 25px;
+
+}
+
+}
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+section{
+
+padding:70px 20px;
+
+}
+
+}
+/* ==========================
+   SCROLL NAVBAR
+========================== */
+
+.navbar.scrolled{
+    background: rgba(15,59,24,.98);
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    padding:14px 10%;
+}
+
+/* ==========================
+   HAMBURGER MENU
+========================== */
+
+.menu-toggle{
+    display:none;
+    flex-direction:column;
+    cursor:pointer;
+}
+
+.menu-toggle span{
+    width:28px;
+    height:3px;
+    margin:4px;
+    background:white;
+    transition:.4s;
+}
+
+/* ==========================
+   TITLE STYLE
+========================== */
+
+section h2{
+    position:relative;
+    display:inline-block;
+    left:50%;
+    transform:translateX(-50%);
+    margin-bottom:50px;
+}
+
+section h2::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:90px;
+
+    height:4px;
+
+    background:var(--secondary);
+
+    left:50%;
+
+    bottom:-12px;
+
+    transform:translateX(-50%);
+
+    border-radius:10px;
+}
+
+/* ==========================
+   CARD EFFECT
+========================== */
+
+.card,
+.pakaian-card,
+.rumah-card{
+
+    transition:.4s ease;
+}
+.pakaian-card img{
+    width:100%;
+    height:500px;
+    object-fit:contain;
+    background:#f8f5ee;
+    padding:15px;
+}
+.card:hover,
+.rumah-card:hover,
+.tradisi-card:hover,
+.pakaian-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+.card img,
+.pakaian-card img{
+
+    transition:.5s;
+}
+
+.card:hover img,
+.pakaian-card:hover img{
+
+    transform:scale(1.08);
+}
+
+/* ==========================
+   BUTTON EFFECT
+========================== */
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.btn::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:100%;
+
+background:rgba(255,255,255,.25);
+
+transition:.5s;
+
+}
+
+.btn:hover::before{
+
+left:100%;
+
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+.gallery img{
+
+filter:brightness(.9);
+
+}
+
+.gallery img:hover{
+
+filter:brightness(1);
+
+}
+
+/* ==========================
+   SCROLL ANIMATION
+========================== */
+
+.hidden{
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1s;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* ==========================
+   BACK TO TOP
+========================== */
+
+.topBtn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:55px;
+
+height:55px;
+
+background:var(--secondary);
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:22px;
+
+color:black;
+
+cursor:pointer;
+
+box-shadow:var(--shadow);
+
+opacity:0;
+
+visibility:hidden;
+
+transition:.4s;
+
+z-index:999;
+
+}
+
+.topBtn.active{
+
+opacity:1;
+
+visibility:visible;
+
+}
+
+.topBtn:hover{
+
+background:var(--accent);
+
+color:white;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+margin-top:60px;
+
+}
+
+footer p{
+
+margin-top:10px;
+
+opacity:.8;
+
+}
+
+/* ==========================
+   RESPONSIVE MOBILE
+========================== */
+
+@media(max-width:768px){
+
+.menu{
+
+position:absolute;
+
+top:75px;
+
+left:0;
+
+width:100%;
+
+background:var(--primary);
+
+flex-direction:column;
+
+display:none;
+
+padding:25px;
+
+}
+
+.menu.active{
+
+display:flex;
+
+}
+
+.menu-toggle{
+
+display:flex;
+
+}
+
+}
+/* ==========================
+   LIGHTBOX
+========================== */
+
+#lightbox{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.85);
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+}
+
+#lightbox.active{
+
+display:flex;
+
+}
+
+#lightbox img{
+
+max-width:90%;
+
+max-height:90%;
+
+border-radius:15px;
+
+box-shadow:0 0 30px rgba(255,255,255,.3);
+
+}
+
+/* Active menu */
+
+.menu a.active{
+
+color:var(--secondary);
+
+font-weight:bold;
+
+}
+/*=========================
+TRADISI
+=========================*/
+
+.tradisi{
+
+background:#fff;
+
+}
+.tradisi h2{
+    font-family:'Cinzel', serif;
+    font-size:40px;
+    color:var(--primary);
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.tradisi-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:30px;
+
+margin-top:50px;
+
+}
+
+.tradisi-card{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+transition:.4s;
+
+}
+.tradisi-card{
+
+cursor:pointer;
+
+}
+
+.tradisi-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.tradisi-card img{
+
+width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+}
+
+.tradisi-card h3{
+
+padding:20px;
+
+color:#1B5E20;
+
+}
+
+.tradisi-card p{
+
+padding:0 20px;
+
+}
+
+.detail-btn{
+transition:.3s;
+
+display:inline-block;
+
+margin:20px;
+
+padding:12px 25px;
+
+background:#1B5E20;
+
+color:white;
+
+border-radius:30px;
+
+cursor:pointer;
+
+transition:.3s;
+
+text-decoration:none;
+
+font-weight:600;
+
+}
+
+.detail-btn:hover{
+
+background:#D4AF37;
+
+color:black;
+
+transform:scale(1.05);
+
+}
+.modal{
+
+display:none;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.7);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+}
+
+.modal-content{
+
+background:white;
+
+width:600px;
+
+padding:40px;
+
+border-radius:20px;
+
+animation:popup .4s;
+
+}
+
+@keyframes popup{
+
+from{
+
+transform:scale(.7);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+.close{
+
+float:right;
+
+font-size:30px;
+
+cursor:pointer;
+
+color:red;
+
+}
+/* ==========================
+        MODAL
+========================== */
+
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.75);
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.modal.active{
+
+    display:flex;
+
+}
+
+.modal-content{
+
+    position:relative;
+
+    width:90%;
+
+    max-width:850px;
+
+    max-height:90vh;
+
+    overflow-y:auto;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    animation:popup .35s ease;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+
+}
+
+.modal-content img{
+
+    width:100%;
+
+    max-height:380px;
+
+    height:auto;
+
+    object-fit:contain;
+
+    border-radius:15px;
+
+    background:#f5f5f5;
+
+    margin-bottom:25px;
+
+}
+
+.modal-content h2{
+
+    color:#1B5E20;
+
+    margin-bottom:20px;
+
+    font-size:32px;
+
+    font-family:'Cinzel', serif;
+
+}
+
+.modal-content h3{
+
+    margin-top:25px;
+
+    margin-bottom:10px;
+
+    color:#D4AF37;
+
+}
+
+.modal-content p{
+
+    text-align:justify;
+
+    line-height:1.8;
+
+}
+
+.modal-content ul,
+
+.modal-content ol{
+
+    margin-left:25px;
+
+    line-height:1.8;
+
+}
+
+.close{
+
+    position:absolute;
+
+    top:18px;
+
+    right:22px;
+
+    font-size:34px;
+
+    cursor:pointer;
+
+    color:#444;
+
+    transition:.3s;
+
+}
+
+.close:hover{
+
+    color:#8B1E1E;
+
+    transform:rotate(90deg);
+
+}
+
+@keyframes popup{
+
+from{
+
+opacity:0;
+
+transform:scale(.85);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+.modal-content{
+
+    width:90%;
+    max-width:850px;
+    max-height:90vh;
+
+    overflow-y:auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    animation:popup .35s ease;
+}
+
+
+
+.modal-content h2{
+
+    color:#0F6D3E;
+
+    margin-bottom:20px;
+
+    font-family:'Cinzel',serif;
+}
+
+.modal-content h3{
+
+    margin-top:25px;
+
+    color:#D4AF37;
+}
+
+.modal-content ul,
+.modal-content ol{
+
+    margin-left:25px;
+    line-height:1.8;
+}
+
+.modal-content p{
+
+    line-height:1.8;
+    text-align:justify;
+}
+
+@keyframes popup{
+
+from{
+
+opacity:0;
+transform:scale(.8);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
